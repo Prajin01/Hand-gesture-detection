@@ -102,7 +102,7 @@ A webcam window will open. Show your hand to the camera and it will detect and c
 ## 👩‍💻 Author
 
 **Prachi**
-SEM-02 DIV C — Python Lab Project
+Python Developer
 
 ---
 
